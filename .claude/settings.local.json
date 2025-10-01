@@ -4,7 +4,12 @@
       "Bash(chmod:*)",
       "Bash(python:*)",
       "Bash(pip install:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git remote remove:*)",
+      "Bash(gh repo delete:*)",
+      "Bash(gh auth:*)"
     ],
     "deny": []
   }
